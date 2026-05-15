@@ -1,6 +1,13 @@
-const options = ["all", "active", "completed"];
+import type { Filter } from "../types";
 
-export default function Filters({ current, onChange }) {
+const options: Filter[] = ["all", "active", "completed"];
+
+type FiltersProps = {
+  current: Filter;
+  onChange: (value: Filter) => void;
+};
+
+export default function Filters({ current, onChange }: FiltersProps) {
   return (
     <div className="filters">
       {options.map((opt) => (

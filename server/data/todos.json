@@ -1,0 +1,38 @@
+[
+  {
+    "id": "0f9b7a86-0f03-4bcf-b901-11ec8f89f6c1",
+    "text": "Complete online JavaScript course",
+    "completed": true,
+    "order": 0
+  },
+  {
+    "id": "3f77de8f-9533-4869-abfd-f933f4f6bc36",
+    "text": "Jog around the park 3x",
+    "completed": false,
+    "order": 1
+  },
+  {
+    "id": "54d1e088-f4a4-4a91-a772-9cda5f5ca749",
+    "text": "10 minutes meditation",
+    "completed": false,
+    "order": 2
+  },
+  {
+    "id": "d46d47da-7ad5-4703-81f5-cc6410a483f0",
+    "text": "Read for 1 hour",
+    "completed": false,
+    "order": 3
+  },
+  {
+    "id": "d07ff9b4-4ac1-4ec2-87e7-0ef3124a50f8",
+    "text": "Pick up groceries",
+    "completed": false,
+    "order": 4
+  },
+  {
+    "id": "ea5dfce3-ba44-4f84-aa08-3e8eb8f77cd2",
+    "text": "Complete Todo App on Frontend Mentor",
+    "completed": false,
+    "order": 5
+  }
+]

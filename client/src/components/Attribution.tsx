@@ -6,10 +6,7 @@ function Attribution() {
         Frontend Mentor
       </a>
       . Coded by{" "}
-      <a
-        href="https://www.frontendmentor.io/profile/P3lm3shka1"
-        target="_blank"
-      >
+      <a href="https://www.frontendmentor.io/profile/P3lm3shka1" target="_blank">
         P3lm3shka1
       </a>
     </div>
